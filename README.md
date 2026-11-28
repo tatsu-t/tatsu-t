@@ -1,29 +1,16 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,100:7aa2f7&height=180&section=header&text=tatsu-t&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=500&lines=Hi+there%2C+I'm+tatsu!;Building+things+with+code.)](https://github.com/tatsu-t)
-
 ![Profile Views](https://komarev.com/ghpvc/?username=tatsu-t&color=7aa2f7&style=flat-square&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/tatsu-t?style=flat-square&color=7aa2f7&labelColor=1a1b26)
+[![GitHub](https://img.shields.io/badge/GitHub-tatsu--t-1a1b26?style=flat-square&logo=github&logoColor=7aa2f7)](https://github.com/tatsu-t)
 
 </div>
 
-## 🛠️ Tech Stack
+## ✨ GitShine Summary
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=ts,js,py,go,rust,html,git,github,linux&theme=dark)](https://skillicons.dev)
-
-</div>
-
-## 📊 GitHub Stats & Streak
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=tatsu-t&show_icons=true&theme=tokyonight&hide_border=true" height="175" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tatsu-t&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="Top Languages" />
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=tatsu-t&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+[![GitHub stats](https://gitshine.com/card/tatsu-t?theme=night)](https://gitshine.com/stats/tatsu-t)
 
 </div>
 
@@ -41,29 +28,30 @@
 
 </div>
 
-## 🟩 Contribution Graph
+## 🛠️ Tech Stack Card
 
 <div align="center">
 
-![tatsu-t's GitHub chart](https://ghchart.rshah.org/7aa2f7/tatsu-t)
+[![Tech Stack](https://github-readme-tech-stack.vercel.app/api/cards?title=Tech%20Stack&theme=tokyo_night&lineCount=2&line1=typescript,typescript,7aa2f7;javascript,javascript,f7df1e;python,python,3776ab;go,go,00add8;&line2=rust,rust,ffffff;html5,html5,e34f26;git,git,f05032;linux,linux,fcc624;)](https://github.com/0l1v3rr/github-readme-tech-stack)
 
 </div>
 
-## 📌 Featured Repositories
+## 📊 GitHub Stats Extended
 
 <div align="center">
 
-[![hyde-theme-viewer](https://github-readme-stats.vercel.app/api/pin/?username=tatsu-t&repo=hyde-theme-viewer&theme=tokyonight&hide_border=true)](https://github.com/tatsu-t/hyde-theme-viewer)
-[![status-site](https://github-readme-stats.vercel.app/api/pin/?username=tatsu-t&repo=status-site&theme=tokyonight&hide_border=true)](https://github.com/tatsu-t/status-site)
+<img src="https://github-stats-extended.vercel.app/api?username=tatsu-t&show_icons=true&theme=tokyonight&hide_border=true" height="175" alt="GitHub Stats Extended" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=tatsu-t&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="Top Languages Extended" />
+
+[![hyde-theme-viewer](https://github-stats-extended.vercel.app/api/pin/?username=tatsu-t&repo=hyde-theme-viewer&theme=tokyonight&hide_border=true)](https://github.com/tatsu-t/hyde-theme-viewer)
+[![status-site](https://github-stats-extended.vercel.app/api/pin/?username=tatsu-t&repo=status-site&theme=tokyonight&hide_border=true)](https://github.com/tatsu-t/status-site)
 
 </div>
 
-## 💬 Quote
+## 😄 Dev Joke
 
 <div align="center">
 
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)](https://github.com/piyushsuthar/github-readme-quotes)
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,100:7aa2f7&height=100&section=footer)
+[![Readme Quotes](https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder)](https://github.com/ABSphreak/readme-jokes)
 
 </div>
